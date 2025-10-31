@@ -18,7 +18,7 @@ Aplicação web vulnerável para estudos e testes de segurança, focada em **SQL
 1. **Clone o repositório:**
    ```bash
    git clone <url-do-repo>
-   cd vulnsPalestra
+   cd lab-vuln
    ```
 
 2. **Execute o build rápido:**
@@ -44,7 +44,7 @@ Aplicação web vulnerável para estudos e testes de segurança, focada em **SQL
 ## 🛠️ Estrutura
 
 ```
-vulnsPalestra/
+lab-vuln/
 ├── index.html          # Página principal
 ├── auth.php            # Sistema de autenticação (vulnerável)
 ├── buscar.php          # Busca com SQL Injection
