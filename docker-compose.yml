@@ -1,0 +1,43 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: vulns_palestra_mysql
+    command: ["--default-authentication-plugin=mysql_native_password"]
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: sqli
+      TZ: America/Sao_Paulo
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - ./mysql.cnf:/etc/mysql/conf.d/mysql.cnf:ro
+      - web_files:/var/www/html
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  web:
+    build: .
+    container_name: vulns_palestra_web
+    depends_on:
+      - db
+    ports:
+      - "8081:80"
+    environment:
+      TZ: America/Sao_Paulo
+    volumes:
+      - web_files:/var/www/html
+    restart: unless-stopped
+
+volumes:
+  db_data:
+    driver: local
+  web_files:
+    driver: local
+
+

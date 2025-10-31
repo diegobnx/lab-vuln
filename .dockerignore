@@ -1,0 +1,30 @@
+# Arquivos do Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Scripts e documentação
+rebuild.sh
+README.md
+*.md
+
+# Arquivos temporários
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Diretórios de cache e build
+node_modules/
+.git/
+.vscode/
+
+# Arquivos de backup
+*.bak
+*.backup
+*~
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo

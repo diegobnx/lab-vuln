@@ -1,0 +1,30 @@
+/* 
+  FONTES OFFLINE - Google Fonts localizadas
+  Mantém a aparência original com fontes baixadas
+*/
+
+/* Orbitron - Fonte futurista para títulos */
+@font-face {
+  font-family: 'Orbitron';
+  src: url('../fonts/Orbitron-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Orbitron';
+  src: url('../fonts/Orbitron-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Share Tech Mono - Fonte monoespaçada para código */
+@font-face {
+  font-family: 'Share Tech Mono';
+  src: url('../fonts/ShareTechMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
